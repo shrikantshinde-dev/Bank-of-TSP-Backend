@@ -2,6 +2,9 @@
 
 This repository contains the backend codebase for the Bank of TSP project.
 
+**Frontend:** [Bank-of-TSP](https://github.com/shrikantshinde-dev/Bank-of-TSP)
+
+
 ## Overview
 
 Bank of TSP is a banking application designed to provide a range of financial services to its customers. This backend component serves as the core logic and data management system for the application.
@@ -26,7 +29,7 @@ Bank of TSP is a banking application designed to provide a range of financial se
 
 To get a local copy of the backend up and running, follow these steps:
 
-1. **Clone the repository**: `git clone https://github.com/NVS-MIT-SHRIKANTSHINDE/Bank-of-TSP-Backend.git`
+1. **Clone the repository**: `git clone https://github.com/shrikantshinde-dev/Bank-of-TSP-Backend.git`
 2. **Navigate to the project directory**: `cd Bank-of-TSP-Backend`
 3. **Set up the database**: Ensure MySQL is installed and create a new database. Update the `application.properties` file with the appropriate database credentials.
 4. **Build and run the application**: Execute `mvn spring-boot:run` to start the backend server.
